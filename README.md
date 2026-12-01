@@ -103,6 +103,6 @@ Issues and responsible disclosure: [Security policy](SECURITY.md) · [Contributi
 
 Copyright © 2026 Sai Tanveesh for original material authored and owned by him. **All rights reserved.**
 
-SERRATE is **publicly viewable, not open-source licensed**. The root [LICENSE](LICENSE) records that no general permission to copy, modify, redistribute, sublicense, or commercially use the proprietary material is granted. Applicable law, GitHub's platform terms, third-party licenses, and any previously granted rights still apply. For permission requests and provenance details, see [licensing policy](docs/LICENSING.md).
+SERRATE is **publicly viewable, not open-source licensed**. The  root [LICENSE](LICENSE) records that no general permission to copy, modify, redistribute, sublicense, or commercially use the proprietary material is granted. Applicable law, GitHub's platform terms, third-party licenses, and any previously granted rights still apply. For permission requests and provenance details, see [licensing policy](docs/LICENSING.md).
 
 Third-party components and their trademarks remain subject to their own terms.
