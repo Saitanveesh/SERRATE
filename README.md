@@ -1,5 +1,11 @@
 # SERRATE
 
+<!-- project-brief -->
+**Cybersecurity / security operations** · `Controlled-lab engineering`
+
+Defensive telemetry, investigation and response verification in authorized environments.
+<!-- /project-brief -->
+
 ![SERRATE: network security and red/blue-team lab overview](docs/brand/serrate-approved-banner.jpg)
 
 **Network Security & Adversary Simulation Lab**
