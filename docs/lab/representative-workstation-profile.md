@@ -1,0 +1,12 @@
+# Representative workstation profile
+
+Reported by project owner from a physical lab visit, not independently inventoried across the fleet. Reference workstation: Lenovo ThinkStation P3 Tower Gen 2, Intel Core Ultra 9 285K (24 cores/24 threads: 8 P + 16 E), 32 GB DDR5-5600 (one module), 1 TB PCIe SSD, RTX PRO 2000 Blackwell 16 GB, Windows 11 Pro, one wired network interface and Wi-Fi/Bluetooth. If uniform across 40 seats, aggregate 960 physical cores, 1280 GB RAM, 40 TB raw disk and 640 GB discrete GPU memory. None is pooled, allocated or benchmarked. Central server excluded. Keep serial numbers, institution identifiers, addresses and actual network inventory restricted.
+
+## Implications
+- Retain 32 GB RAM budget; hybrid CPU cores are not equivalent and guest scheduling/throughput needs measurement. Do not increase VM count on CPU count alone.
+- Windows Hyper-V private virtual switch is a candidate if institution/vendor permits enabling Hyper-V; no change to features or firmware without approval. Existing approved Linux KVM is an alternative if installed; dual boot and free partition size not verified. No assumption of Windows guest licensing or GPU passthrough.
+- Single wired NIC limits conventional separate management and capture interfaces. Start with virtual range visibility; physical SPAN requires supported switch configuration and suitable capture/management separation. No capture on campus or vendor systems. Wi-Fi, Bluetooth networking and other uplinks must be checked as potential paths; no bridging/NAT/external switch for isolated exercise guests. Verify IPv4 and IPv6 isolation independently.
+- GPUs are useful for future independent offline inference or parallel research jobs, not a shared 640 GB device and not a requirement for initial SOC. Do not assume GPU access from guests, drivers or cluster capacity. Keep AI workloads separate from critical telemetry.
+- Remaining prerequisites: representative read-only OS inventory and fleet consistency, usable free disk, actual Linux availability, virtualization state, Ethernet negotiated speed, switch/VLAN/SPAN, server duties and capacity, approval and vendor constraints. No installation or physical changes authorized by this record.
+
+References: https://www.intel.com/content/www/us/en/products/sku/241060/intel-core-ultra-9-processor-285k-36m-cache-up-to-5-70-ghz/specifications.html ; https://psref.lenovo.com/Product/ThinkStation_P3_Tower_Gen_2 ; https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/install-hyper-v
